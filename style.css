@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Beth+Ellen&family=Pinyon+Script&family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Beth+Ellen&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Text+Me+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Wix+Madefor+Display:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wdth,wght@118.8,311&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+U:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sawarabi+Mincho&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+body{
+    background-color: rgb(0, 0, 0);
+    font-family:"Text Me One" , sans-serif ;
+    font-size: 16px;
+    color: #ffffff;
+}
+footer {
+    margin-top:  120px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 40px 20px;
+    text-align: center;
+    color: #7f7f7f;
+    font-size: 14px;
+}
+.hero-imagem img{
+    width: 500px;
+
+    border-radius: 200px;
+}
+ul {
+    align-items: center;
+    text-align: center;
+    display: grid;
+    grid-auto-flow: column;
+    gap: 10px;
+    list-style-type: none;
+    left: 100rem;
+}
+
+li{
+    background-color: rgb(97, 33, 103);
+    border-radius: 52px;
+    padding: 35px;
+    width: 250px;
+    text-align: center center;
+    font-size: x-large;
+}
+
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+a:hover{
+    color: rgb(169, 169, 155);
+}
+title{
+    padding: 20px;
+    text-align: center;
+}
+.cabecalho p{
+    padding: 10px;
+    text-align: center; 
+    background-color: rgb(57, 29, 60);
+    color: #ffffff;
+}
+.eu{
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 150px;
+
+    min-height: 100vh;
+
+    padding: 50px;
+}
+.apresentacao{
+    max-width: 1200px;
+}
+
+.apresentacao p{
+    font-size: 40px;
+    line-height: 1.5;
+}
+.apresentacao h2{
+    font-size: 60px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 0;
+    font-family: 'Wix Madefor Display', cursive;
+    
+}
+.fala-comigo{
+    align-items: center center;
+    padding: 20px 50px;
+    background-color: rgb(97, 33, 103);
+    border-radius: 52px;
+    width: 250px;
+    font-size: medium;
+    margin-left: 380px;
+    color: #ffffff;
+    font-family: 'Fredoka', cursive;
+
+}
+.fala-comigo2{
+    
+    padding: 5px 5px;
+    background-color: rgb(97, 33, 103);
+    border-radius: 2000px;
+    
+    font-size: medium;
+    margin-left: 10px;
+    color: #ffffff;
+    font-family: 'Fredoka', cursive;
+
+}
+h1{
+    font-family: 'Pinyon Script', cursive;
+    font-size: 50px;
+    text-align: center;
+}
+
+.sobre{    
+    font-size: 25px;
+    line-height: 1.5;
+}
+.sobre-tudo{
+
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto; 
+    padding: 250px 30px;
+    border-radius: 50px;
+    border: 2px solid rgb(57, 29, 60);
+    color: white;
+    text-align: center;
+    background-color: rgba(230, 179, 235, 0.573);
+}
+
+.sobre-tudo h3{
+    font-size: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+h4{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+h5{
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.projetos-tudo{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.habilidades{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+}
+.habilidades li{
+    background-color: rgb(97, 33, 103);
+    border-radius: 0px;
+    padding: 15px 25px;
+    width: 200px;
+    font-size: 22px;
+}
+.contato form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.contato input,
+.contato textarea{
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+}
+.contato button{
+    padding: 15px 100px;
+    border-radius: 12px;
+    border: none;
+    background-color: rgb(97, 33, 103);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    align-self: center;
+}
+.fonte-alternativa{
+    font-family: 'Creepster', sans-serif;
+}
+
+.fonte-alternativa h1{
+    font-family: 'Creepster', sans-serif;
+}
+
+.fonte-alternativa h2,
+.fonte-alternativa h3,
+.fonte-alternativa h4,
+.fonte-alternativa h5{
+    font-family: 'Creepster', sans-serif;
+}
+
+.fonte-alternativa .fala-comigo{
+    font-family: 'Creepster', sans-serif;
+}
+.botaoo{
+    background-color: #e96e1c;
+    font-family: 'Creepster', sans-serif;
+    padding: 15px 15px;
+}
+.card{
+    width: 300px;
+    min-height: 350px;
+    border: 3px solid rgb(240, 77, 240);
+    border-radius: 20px;
+    padding: 25px;
+    color: rgb(255, 255, 255);
+    background-color: rgba(230, 179, 235, 0.573);
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+.foto{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.link{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 0);
+    color: #000000;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-align: center;
+}
